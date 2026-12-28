@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZERO — Software Architect & Full-Stack Developer</title>
+<meta name="description" content="ZERO — full-stack developer and product builder. Arabic-first web apps, WhatsApp and Telegram bots, and interactive work. Live projects and case studies.">
+<meta name="theme-color" content="#07070a">
+<meta property="og:title" content="ZERO — Software Architect & Full-Stack Developer">
+<meta property="og:description" content="Arabic-first web apps, WhatsApp and Telegram bots, and interactive work.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070a'/%3E%3Cpath d='M18 20h28L22 44h24' fill='none' stroke='%23d6ff3f' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work" data-en="Skip to work" data-ar="تخطَّ إلى الأعمال">Skip to work</a>
+
+<header class="site-head" id="head">
+  <a class="brand" href="#top" aria-label="ZERO — home">
+    <span class="brand-mark" aria-hidden="true">Z</span>
+    <span class="brand-text">ZERO</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#work" data-en="Work" data-ar="الأعمال">Work</a>
+    <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+    <a href="#stack" data-en="Stack" data-ar="التقنيات">Stack</a>
+    <a href="#about" data-en="About" data-ar="عني">About</a>
+    <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+  </nav>
+  <div class="head-actions">
+    <button class="lang" id="lang" type="button" aria-label="Switch language">
+      <span class="lang-on">EN</span><span class="lang-sep">/</span><span class="lang-off">ع</span>
+    </button>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas class="hero-canvas" id="ink" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-en="Available for work · Remote · UTC+2" data-ar="متاح للشغل · عن بُعد · UTC+2">Available for work · Remote · UTC+2</span>
+      </p>
+      <h1 class="hero-title">
+        <span data-en="Software that" data-ar="سوفتوير">Software that</span>
+        <em data-en="speaks Arabic." data-ar="بيتكلم عربي.">speaks Arabic.</em>
+      </h1>
+      <p class="hero-sub" data-en="I'm ZERO — a full-stack developer and product builder. I ship Arabic-first web apps, WhatsApp and Telegram bots, and interactive pieces that people actually use." data-ar="أنا ZERO — مطوّر Full Stack وبابني منتجات. بشتغل على تطبيقات ويب عربية، وبوتات واتساب وتليجرام، وحاجات تفاعلية الناس بتستخدمها فعلًا.">
+        I'm ZERO — a full-stack developer and product builder. I ship Arabic-first web apps, WhatsApp and Telegram bots, and interactive pieces that people actually use.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#work">
+          <span data-en="See the work" data-ar="شوف الأعمال">See the work</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+        <a class="btn btn-ghost" href="https://github.com/dhs328171-crypto" target="_blank" rel="noopener">
+          GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <p class="hero-note" data-en="Ink above: thousands of particles settling into type. It reacts to your cursor." data-ar="الحبر فوق: آلاف الجزيئات بتستقر على شكل حروف، وبتتحرك مع الماوس.">
+        Ink above: thousands of particles settling into type. It reacts to your cursor.
+      </p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat reveal"><b>9</b><span data-en="shipped projects" data-ar="مشروع شغال">shipped projects</span></div>
+      <div class="stat reveal"><b>990+</b><span data-en="bot commands" data-ar="أمر في البوت">bot commands</span></div>
+      <div class="stat reveal"><b>12</b><span data-en="Python lessons" data-ar="درس بايثون">Python lessons</span></div>
+      <div class="stat reveal"><b>6</b><span data-en="hackathon entries" data-ar="مشاركة في هاكاثون">hackathon entries</span></div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" data-en="Selected work" data-ar="أعمال مختارة">Selected work</h2>
+        <p class="sec-sub" data-en="Everything here is live. Tap through and try it." data-ar="كل اللي هنا شغال على النت. افتحه وجرّبه.">Everything here is live. Tap through and try it.</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects">
+        <button class="chip is-on" data-filter="all" data-en="All" data-ar="الكل">All</button>
+        <button class="chip" data-filter="product" data-en="Products" data-ar="منتجات">Products</button>
+        <button class="chip" data-filter="bots" data-en="Bots &amp; AI" data-ar="بوتات وذكاء">Bots &amp; AI</button>
+        <button class="chip" data-filter="web" data-en="Web apps" data-ar="تطبيقات">Web apps</button>
+        <button class="chip" data-filter="creative" data-en="Creative" data-ar="إبداعي">Creative</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" data-en="What I do" data-ar="بشتغل في إيه">What I do</h2>
+        <p class="sec-sub" data-en="Four things, done end to end: the build, the deploy and the copy." data-ar="أربع حاجات، من الأول للآخر: البناء والنشر والكلام نفسه.">Four things, done end to end: the build, the deploy and the copy.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <span class="svc-num">01</span>
+          <h3 data-en="Full-stack web apps" data-ar="تطبيقات ويب كاملة">Full-stack web apps</h3>
+          <p data-en="React or Next on the front, Node and Postgres behind it. Auth, dashboards, billing, roles — built to run, not to demo." data-ar="واجهة بـReact أو Next، وخلفها Node وPostgres. تسجيل دخول ولوحات تحكم وصلاحيات — حاجة تشتغل، مش مجرد عرض.">React or Next on the front, Node and Postgres behind it. Auth, dashboards, billing, roles — built to run, not to demo.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="svc-num">02</span>
+          <h3 data-en="WhatsApp &amp; Telegram bots" data-ar="بوتات واتساب وتليجرام">WhatsApp &amp; Telegram bots</h3>
+          <p data-en="Command bots with real buttons, ordering, a shop, roles and an owner dashboard. One backend serving both channels." data-ar="بوتات أوامر بأزرار حقيقية، وطلبات، ومتجر، وصلاحيات، ولوحة تحكم للمالك. باك اند واحد بيخدم القناتين.">Command bots with real buttons, ordering, a shop, roles and an owner dashboard. One backend serving both channels.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="svc-num">03</span>
+          <h3 data-en="AI that stays cheap" data-ar="ذكاء اصطناعي من غير فاتورة">AI that stays cheap</h3>
+          <p data-en="Model routing across free tiers with fallbacks, so an assistant keeps answering when a quota runs out instead of dying." data-ar="توزيع الموديلات على الطبقات المجانية مع بدائل، علشان المساعد يفضل يرد لما الكوتة تخلص مش يقف.">Model routing across free tiers with fallbacks, so an assistant keeps answering when a quota runs out instead of dying.</p>
+        </article>
+        <article class="svc reveal">
+          <span class="svc-num">04</span>
+          <h3 data-en="Arabic-first interfaces" data-ar="واجهات عربية من الأساس">Arabic-first interfaces</h3>
+          <p data-en="RTL layouts, Egyptian Arabic copy and Arabic type treated as the design, not as a translation pass at the end." data-ar="تخطيط من اليمين للشمال، وكلام مصري، وخط عربي هو التصميم نفسه مش ترجمة في الآخر.">RTL layouts, Egyptian Arabic copy and Arabic type treated as the design, not as a translation pass at the end.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" id="stack">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" data-en="The stack" data-ar="التقنيات">The stack</h2>
+        <p class="sec-sub" data-en="What I reach for, and what these projects actually run on." data-ar="اللي بشتغل بيه، واللي المشاريع دي شغالة عليه فعلًا.">What I reach for, and what these projects actually run on.</p>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+    <div class="wrap stack-list">
+      <div class="stack-col reveal">
+        <h3 data-en="Front" data-ar="الواجهة">Front</h3>
+        <p>React · Next.js · TypeScript · Tailwind · Framer Motion · Canvas 2D</p>
+      </div>
+      <div class="stack-col reveal">
+        <h3 data-en="Back" data-ar="الخلفية">Back</h3>
+        <p>Node · Express · Postgres · Drizzle · Neon · MongoDB · Redis</p>
+      </div>
+      <div class="stack-col reveal">
+        <h3 data-en="Bots &amp; AI" data-ar="البوتات والذكاء">Bots &amp; AI</h3>
+        <p>Baileys · Telegram Bot API · OpenAI-compatible APIs · Groq · Gemini · Workers AI</p>
+      </div>
+      <div class="stack-col reveal">
+        <h3 data-en="Ship" data-ar="النشر">Ship</h3>
+        <p>Vercel · Render · Cloudflare Workers &amp; Pages · GitHub Pages · Docker · Git</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <h2 class="sec-title" data-en="About" data-ar="عني">About</h2>
+        <p class="reveal" data-en="I'm self-taught. I learned by shipping: a WhatsApp platform for small shops, a study tool for Arabic-speaking students, a game about getting through Cairo traffic, a piece where a spoken word turns into wet ink." data-ar="أنا اتعلمت بنفسي، واتعلمت بالشغل: منصة واتساب للمحلات الصغيرة، وأداة مذاكرة للطلبة العرب، ولعبة عن الزحمة في القاهرة، وحاجة الكلمة فيها بتبقى حبر سايل.">
+          I'm self-taught. I learned by shipping: a WhatsApp platform for small shops, a study tool for Arabic-speaking students, a game about getting through Cairo traffic, a piece where a spoken word turns into wet ink.
+        </p>
+        <p class="reveal" data-en="I care about the boring parts — the session that survives a restart, the model that falls back when its quota dies, the Arabic that sounds like a person. That's what makes a product usable after the demo." data-ar="بيهمني الجزء الممل: الجلسة اللي بتفضل شغالة بعد ما السيرفر يعيد التشغيل، والموديل اللي بيلاقي بديل لما الكوتة تخلص، والعربي اللي بيبان كلام إنسان. ده اللي بيخلي المنتج ينفع بعد الديمو.">
+          I care about the boring parts — the session that survives a restart, the model that falls back when its quota dies, the Arabic that sounds like a person. That's what makes a product usable after the demo.
+        </p>
+        <p class="reveal" data-en="Most of my work starts with a real annoyance from a shop owner, a student or a friend, and ends with something live on a URL." data-ar="أغلب شغلي بيبدأ من مشكلة حقيقية من صاحب محل أو طالب أو صاحب، وبينتهي بحاجة شغالة على لينك.">
+          Most of my work starts with a real annoyance from a shop owner, a student or a friend, and ends with something live on a URL.
+        </p>
+      </div>
+      <aside class="about-card reveal">
+        <div class="about-row"><span data-en="Based" data-ar="المقر">Based</span><b data-en="Remote · UTC+2" data-ar="عن بُعد · UTC+2">Remote · UTC+2</b></div>
+        <div class="about-row"><span data-en="Focus" data-ar="التركيز">Focus</span><b data-en="Arabic-first products" data-ar="منتجات عربية">Arabic-first products</b></div>
+        <div class="about-row"><span data-en="Open to" data-ar="متاح لـ">Open to</span><b data-en="Freelance · collaborations" data-ar="شغل حر · تعاون">Freelance · collaborations</b></div>
+        <div class="about-row"><span data-en="Languages" data-ar="اللغات">Languages</span><b data-en="Arabic · English" data-ar="عربي · إنجليزي">Arabic · English</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-inner">
+      <h2 class="contact-title" data-en="Got something to build?" data-ar="عندك حاجة عايز تبنيها؟">Got something to build?</h2>
+      <p class="contact-sub" data-en="The fastest way to see how I work is the code and the live links. Both are open." data-ar="أسرع طريقة تشوف بيها شغلي هي الكود واللينكات الشغالة. الاتنين مفتوحين.">The fastest way to see how I work is the code and the live links. Both are open.</p>
+      <div class="contact-links">
+        <a class="btn btn-solid" href="https://github.com/dhs328171-crypto" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://devpost.com/dhs328171" target="_blank" rel="noopener">Devpost <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="https://zero-wabot.github.io/tawsila/" target="_blank" rel="noopener" data-en="Play the game" data-ar="العب اللعبة">Play the game</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© 2026 ZERO</span>
+    <span data-en="One page. No framework. Hand-built." data-ar="صفحة واحدة. بدون فريمورك. مبنية بالإيد.">One page. No framework. Hand-built.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
